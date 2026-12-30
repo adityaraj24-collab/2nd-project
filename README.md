@@ -1,3 +1,3 @@
 # 2nd-project  
 <br>
-this is got github
+this is for github
